@@ -17166,6 +17166,22 @@ html .case-study-view:is(#riskRadarView,#supplyChainMappingView) .supply-craft-v
   html .case-study-view:is(#riskRadarView,#supplyChainMappingView) .supply-craft-v380-details { row-gap: 48px; }
 }
 
+
+/* v392 — paired concept GIFs, with their own descriptions. */
+html #supplyChainMappingView #scm-concept .scm-concept-gallery {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  align-items: start;
+  gap: var(--case-card-space, 24px) !important;
+  width: 100%;
+}
+html #supplyChainMappingView #scm-concept .scm-concept-item { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+html #supplyChainMappingView #scm-concept .scm-concept-item > .case-body { margin: 0 !important; max-width: none; }
+html #supplyChainMappingView #scm-concept .scm-concept-item > .case-image-frame { margin: 0 !important; }
+@media (max-width: 760px) {
+  html #supplyChainMappingView #scm-concept .scm-concept-gallery { grid-template-columns: minmax(0, 1fr) !important; row-gap: 48px !important; }
+  html #supplyChainMappingView #scm-concept .scm-concept-item { gap: 20px; }
+}
 </style>
 </head>
 <body>
@@ -18010,9 +18026,18 @@ html .case-study-view:is(#riskRadarView,#supplyChainMappingView) .supply-craft-v
 <section class="case-section" id="scm-concept">
 <header class="case-section-heading"><span class="case-section-number">06</span><h2 class="case-section-title">Final concept</h2><span aria-hidden="true" class="case-section-icon"><svg aria-hidden="true" viewbox="0 -960 960 960"><path d="M160-440v-80h640v80H160Z" fill="currentColor"></path></svg></span></header>
 <div class="case-blocks">
-<div class="case-block scm-concept-visual"><h3 class="case-block-title">Tree List</h3>
+<div class="case-block scm-concept-pair"><h3 class="case-block-title">What is the final concept?</h3>
+<div class="case-image-gallery scm-concept-gallery">
+<div class="scm-concept-item">
 <div class="case-image-frame"><a class="case-image-link" data-lightbox-alt="Final expandable supplier-network concept" data-lightbox-src="assets/case-study-media/29790aea14db-672ab9208593a867cb758566_mymovie-ezgif.com-effects.gif" href="assets/case-study-media/29790aea14db-672ab9208593a867cb758566_mymovie-ezgif.com-effects.gif"><img alt="Final expandable supplier-network concept" class="case-image" loading="lazy" src="assets/case-study-media/29790aea14db-672ab9208593a867cb758566_mymovie-ezgif.com-effects.gif"/></a></div>
-<p class="case-body">A user lands on the supply-chain page and sees the complete supplier network in a data table with an expandable tree list. The hierarchy keeps complex relationships tidy while allowing the user to open as many tiers as needed, find a company and continue to its sites.</p></div>
+<p class="case-body">An expandable tree list gives users a clear view of their supplier network, allowing them to explore multiple tiers, find companies and navigate to their individual sites.</p>
+</div>
+<div class="scm-concept-item">
+<div class="case-image-frame"><a class="case-image-link" data-lightbox-alt="Final product-pathway concept" data-lightbox-src="assets/case-study-media/3960337b947f-672ad1d8546851ae6eead135_ezgif.com-optimize.gif" href="assets/case-study-media/3960337b947f-672ad1d8546851ae6eead135_ezgif.com-optimize.gif"><img alt="Final product-pathway concept" class="case-image" loading="lazy" src="assets/case-study-media/3960337b947f-672ad1d8546851ae6eead135_ezgif.com-optimize.gif"/></a></div>
+<p class="case-body">On the sites page, users can consume detailed site data and switch between tiers to trace all sites related to a product pathway.</p>
+</div>
+</div>
+</div>
 
 <div aria-labelledby="supply-craft-v380-heading" class="case-blocks supply-craft-v380" id="supply-ui-craft">
 <div class="case-block">
@@ -18042,9 +18067,7 @@ html .case-study-view:is(#riskRadarView,#supplyChainMappingView) .supply-craft-v
 </article>
 </div>
 </div>
-<div class="case-block scm-concept-visual"><h3 class="case-block-title">Tube Map</h3>
-<div class="case-image-frame"><a class="case-image-link" data-lightbox-alt="Final product-pathway concept" data-lightbox-src="assets/case-study-media/3960337b947f-672ad1d8546851ae6eead135_ezgif.com-optimize.gif" href="assets/case-study-media/3960337b947f-672ad1d8546851ae6eead135_ezgif.com-optimize.gif"><img alt="Final product-pathway concept" class="case-image" loading="lazy" src="assets/case-study-media/3960337b947f-672ad1d8546851ae6eead135_ezgif.com-optimize.gif"/></a></div>
-<p class="case-body">On the sites page, users can consume detailed site data and switch between tiers to trace all sites related to a product pathway.</p></div>
+
 <div aria-labelledby="tube-craft-heading" class="case-blocks supply-craft-v380" id="tube-ui-craft">
 <div class="case-block"><h3 class="case-block-title" id="tube-craft-heading">Designing the details of the Tube Map</h3><p class="case-body">The Tube Map connects company-level trading relationships to the sites within a specific supply chain, keeping the pathway visible while users explore site information.</p></div>
 <div class="case-image-frame supply-craft-v380-showcase"><a aria-label="Enlarge the Tube Map interface illustration" class="case-image-link" data-lightbox-alt="Sedex Supply chain sites screen with the trading pathway, customer supplier reference and site management table highlighted" data-lightbox-src="assets/tube-map-ui-craft.webp" href="assets/tube-map-ui-craft.webp"><img alt="Supply chain sites interface with three enlarged original UI details" class="case-image" decoding="async" loading="lazy" src="assets/tube-map-ui-craft.webp"/></a></div>
